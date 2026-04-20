@@ -1,34 +1,216 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Startseite für Pfadfindergruppe - DPSG Phoenix</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header-container">
+        <!-- LOGO AND TITLE -->
+        <a href="#" class="logo-link" aria-label="Zurück zur Startseite">
+          <img
+            src="./assets/images/Phx_Logo_transparent.png"
+            alt="DPSG Phoenix Logo"
+            class="logo-img"
+          />
+          <h1 class="logo-title">DPSG-Phoenix</h1>
+        </a>
+        <!-- NAVIGATION -->
+        <nav class="main-nav" aria-label="Hauptnavigation">
+          <ul class="nav-list">
+            <li><a href="#about" class="nav-link">Wer wir sind</a></li>
+            <li><a href="#groups" class="nav-link">Unsere Gruppen</a></li>
+            <li><a href="#adventures" class="nav-link">Unsere Abenteuer</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-  <!DOCTYPE html>
-  <html lang="en">
-    <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Startseite für Pfadfindergruppe</title>
-      <style>
-        /* Basic reset */
-        body {
-          margin: 0;
-          padding: 0;
-          width: 100%;
-          overflow-x: hidden;
-          background-color: white; /* Ensure background is white */
-        }
-        
-        /* Ensure root takes full width and centers content */
-        #root {
-          width: 100%;
-          max-width: 100%;
-          margin: 0 auto;
-          padding: 0;
-          display: block;
-        }
-      </style>
-    </head>
+    <main>
+      <!-- HERO / ABOUT SECTION -->
+      <section id="about" class="about-section">
+        <div class="about-content">
+          <p>
+            Wir sind der Stamm Phoenix im Diözesanverband Berlin der Deutschen
+            Pfadfinder*Innenschaft Sankt Georg (DPSG). Unser Stamm wurde 2007 in
+            der Gemeinde St. Ludwig gegründet und geht auf die Stämme Heilig
+            Kreuz und Maximilian Kolbe zurück. Als Teil der DPSG bieten wir
+            jungen Menschen einen Ort, an dem sie Gemeinschaft finden, sich
+            weiterentwickeln und spannende Abenteuer erleben können.
+          </p>
+          <p>
+            Unsere Gruppenstunden finden einmal wöchentlich in unseren Räumen in
+            der Johann-Georg-Straße 8, 10709 Berlin statt. Dort treffen sich
+            unsere vier Altersstufen – die Wölflinge (6–9 Jahre), die
+            Jungpfadfinder*innen (9–12 Jahre), die Pfadis (12–16 Jahre) und die
+            Rover (16–21 Jahre) – um gemeinsam zu lernen, zu spielen und zu
+            wachsen.
+          </p>
+          <p>
+            Neben den regelmäßigen Gruppenstunden bieten wir ein vielfältiges
+            Programm, das Pfingst-, Sommer- und Winterlager und andere coole
+            Aktionen umfasst. Diese finden an verschiedenen Orten in Deutschland
+            und manchmal auch im Ausland statt. Hier sammeln wir nicht nur
+            unvergessliche Erlebnisse, sondern auch wertvolle Erfahrungen, die
+            uns als Gemeinschaft stärken.
+          </p>
+          <p>
+            Ein wichtiger Bestandteil unserer Aktivitäten ist das Leben und
+            Erleben in der Natur, weshalb wir bei unseren Lagern auch meistens
+            draußen zelten. Lasst Euch davon jedoch nicht abschrecken – unser
+            Programm ist flexibel und kann individuell angepasst werden, sodass
+            für jeden etwas dabei ist.
+          </p>
+          <p>
+            Wir freuen uns immer über neue Leute – sowohl Neulinge als auch
+            Wiedereinsteiger. Wenn Du Interesse hast, an unseren Gruppenstunden
+            teilzunehmen oder sogar selbst eine Gruppenstunde zu leiten,
+            kontaktiere uns gerne unter
+            <a href="mailto:vorstand@dpsg-phoenix.de"
+              >vorstand@dpsg-phoenix.de</a
+            >.
+          </p>
+          <p>
+            Für einen aktuellen Einblick in unsere Aktivitäten und Projekte
+            empfehlen wir, uns auf Instagram unter @dpsg_phoenix zu folgen.
+          </p>
+          <p>Wir freuen uns darauf, Dich kennenzulernen!</p>
+        </div>
+        <div class="about-image">
+          <!-- Placeholder for hero image -->
+          <img src="./assets/images/DSC00097.jpg" alt="Pfadfinder Gruppe" />
+        </div>
+      </section>
 
-    <body>
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-    </body>
-  </html>
-  
+      <!-- GROUPS SECTION -->
+      <section id="groups" class="groups-section">
+        <h2 class="section-title">Was machen wir als Pfadfinder</h2>
+        <div class="groups-intro">
+          <p>
+            Hier finden alle ihren Platz, die Abenteuer erleben, Werte stärken
+            und gemeinsam wachsen möchten. Die Inhalte richten sich an
+            neugierige Einsteiger, die erste Schritte im Pfadfinden gehen
+            wollen, ebenso wie an erfahrene Mitglieder, die neue
+            Herausforderungen suchen.
+          </p>
+          <p>
+            Auch Eltern und Unterstützer erhalten einen Einblick, wie das
+            Pfadfinderprogramm Persönlichkeitsentwicklung, Verantwortung und
+            soziales Miteinander fördert.
+          </p>
+        </div>
+
+        <div class="groups-grid">
+          <!-- Wölflinge -->
+          <article class="group-card" style="--group-color: var(--primary)">
+            <div class="group-info">
+              <h3>Wölflinge</h3>
+              <p class="age">7 - 10 Jahre</p>
+              <p class="time">Mi. 17:00 - 18:30</p>
+            </div>
+          </article>
+
+          <!-- Jungpfadfinder -->
+          <article class="group-card" style="--group-color: var(--blue)">
+            <div class="group-info">
+              <h3>Jungpfadfinder</h3>
+              <p class="age">10 - 13 Jahre</p>
+              <p class="time">Do. 17:30 - 19:00</p>
+            </div>
+          </article>
+
+          <!-- Pfadfinder -->
+          <article class="group-card" style="--group-color: var(--green)">
+            <div class="group-info">
+              <h3>Pfadfinder</h3>
+              <p class="age">13 - 16 Jahre</p>
+              <p class="time">Di. 18:30 - 20:00</p>
+            </div>
+          </article>
+
+          <!-- Rover -->
+          <article
+            class="group-card"
+            style="--group-color: var(--dark-contrast)"
+          >
+            <div class="group-info" style="color: var(--off-white)">
+              <h3>Rover</h3>
+              <p class="age">Ü16 Jährige</p>
+              <p class="time">Di. 19:00 - 20:30</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- PROJECTS / CAROUSEL -->
+      <section id="adventures" class="projects-section">
+        <h2 class="section-title" style="color: var(--off-white)">
+          Unsere Projekte
+        </h2>
+        <div class="carousel-container">
+          <!-- UPDATE IMAGES HERE BY ADDING/REMOVING IMG TAGS -->
+          <img
+            src="./assets/images/IMG-20251126-WA0010.jpg"
+            alt="Projektbild 1"
+          />
+          <img
+            src="./assets/images/IMG-20251126-WA0011.jpg"
+            alt="Projektbild 2"
+          />
+          <img
+            src="./assets/images/IMG-20251126-WA0012.jpg"
+            alt="Projektbild 3"
+          />
+          <img
+            src="./assets/images/IMG-20251126-WA0015.jpg"
+            alt="Projektbild 4"
+          />
+        </div>
+      </section>
+
+      <!-- JOIN US SECTION -->
+      <section id="join" class="join-section">
+        <h2 class="section-title">Werde Teil unseres Stammes</h2>
+        <div class="join-content">
+          <p>
+            Du suchst ein Umfeld, in dem Abenteuer, Gemeinschaft und
+            Verantwortung zusammengehören? Bei uns findest du Freundschaften,
+            die bleiben, Aktivitäten, die dich fordern, und Erfahrungen, die
+            dich wachsen lassen. Ob du gerne draußen unterwegs bist, neue
+            Fähigkeiten lernen willst oder einfach eine Gruppe suchst, in der du
+            du selbst sein kannst – wir freuen uns über jedes neue Mitglied, das
+            unseren Stamm bereichert.
+          </p>
+          <p>
+            Wenn du neugierig geworden bist und den nächsten Schritt gehen
+            möchtest, findest du in unserem
+            <a href="https://dpsg-phoenix.de/anmeldung" class="register-link"
+              >Anmeldeformular</a
+            >
+            alle wichtigen Infos zu Einstieg, Beitrag und Ansprechpartnern. Füll
+            es einfach aus und komm bei einer unserer Gruppenstunden vorbei –
+            wir heißen dich gerne willkommen.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-info">
+          <h3>DPSG-Phoenix</h3>
+          <p>Johann-Georg-Straße 8</p>
+          <p>10709 Berlin</p>
+        </div>
+        <div class="footer-links">
+          <a href="#impressum">Impressum</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

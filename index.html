@@ -1,34 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Startseite für Pfadfindergruppe</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="/" class="logo-link" aria-label="Zur Startseite">
+          <img src="assets/images/logo.png" alt="Pfadfindergruppe Logo" class="logo" />
+        </a>
+        <nav class="nav-links">
+          <a href="#wer-wir-sind">Wer wir sind</a>
+          <a href="#unsere-gruppen">Unsere Gruppen</a>
+          <a href="#unsere-abenteuer">Unsere Abenteuer</a>
+        </nav>
+      </div>
+    </header>
 
-  <!DOCTYPE html>
-  <html lang="en">
-    <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Startseite für Pfadfindergruppe</title>
-      <style>
-        /* Basic reset */
-        body {
-          margin: 0;
-          padding: 0;
-          width: 100%;
-          overflow-x: hidden;
-          background-color: white; /* Ensure background is white */
-        }
-        
-        /* Ensure root takes full width and centers content */
-        #root {
-          width: 100%;
-          max-width: 100%;
-          margin: 0 auto;
-          padding: 0;
-          display: block;
-        }
-      </style>
-    </head>
+    <main>
+      <!-- HERO SECTION -->
+      <section class="hero" id="hero">
+        <div class="hero-image-container">
+          <img src="assets/images/hero-banner.jpg" alt="Pfadfinder am Lagerfeuer" class="hero-image" />
+        </div>
+        <div class="hero-content">
+          <h1>Entdecke das Abenteuer!</h1>
+          <p>Gemeinschaft, Natur und unvergessliche Erlebnisse für alle Altersgruppen.</p>
+          <a href="#unsere-gruppen" class="btn btn-primary">Mach mit!</a>
+        </div>
+      </section>
 
-    <body>
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-    </body>
-  </html>
-  
+      <!-- WER WIR SIND -->
+      <section class="about" id="wer-wir-sind">
+        <div class="container">
+          <h2>Wer wir sind</h2>
+          <p>Wir sind eine aktive Pfadfindergruppe, die sich regelmäßig trifft, um gemeinsam die Natur zu erkunden, neue Fähigkeiten zu erlernen und Freundschaften fürs Leben zu schließen. Bei uns steht die Gemeinschaft im Vordergrund.</p>
+        </div>
+      </section>
+
+      <!-- UNSERE GRUPPEN -->
+      <section class="groups" id="unsere-gruppen">
+        <div class="container">
+          <h2>Unsere Gruppen</h2>
+          <div class="groups-grid">
+
+            <!-- WÖLFLINGE (ORANGE) -->
+            <div class="group-card woelflinge">
+              <div class="group-image-wrapper">
+                <img src="assets/images/group-woelflinge.jpg" alt="Wölflinge" class="group-image" />
+              </div>
+              <div class="group-info">
+                <h3>Wölflinge</h3>
+                <p>7 - 10 Jahre</p>
+                <p>Spiel, Spaß und erste Entdeckungen in der Natur.</p>
+              </div>
+            </div>
+
+            <!-- JUNGPFADFINDER (BLAU) -->
+            <div class="group-card jungpfadfinder">
+              <div class="group-image-wrapper">
+                <img src="assets/images/group-jungpfadfinder.jpg" alt="Jungpfadfinder" class="group-image" />
+              </div>
+              <div class="group-info">
+                <h3>Jungpfadfinder</h3>
+                <p>10 - 13 Jahre</p>
+                <p>Gemeinsam Abenteuer erleben und Verantwortung übernehmen.</p>
+              </div>
+            </div>
+
+            <!-- PFADFINDER (GRÜN) -->
+            <div class="group-card pfadfinder">
+              <div class="group-image-wrapper">
+                <img src="assets/images/group-pfadfinder.jpg" alt="Pfadfinder" class="group-image" />
+              </div>
+              <div class="group-info">
+                <h3>Pfadfinder</h3>
+                <p>13 - 16 Jahre</p>
+                <p>Eigene Projekte planen und die Welt entdecken.</p>
+              </div>
+            </div>
+
+            <!-- ROVER (ROT) -->
+            <div class="group-card rover">
+              <div class="group-image-wrapper">
+                <img src="assets/images/group-rover.jpg" alt="Rover" class="group-image" />
+              </div>
+              <div class="group-info">
+                <h3>Rover</h3>
+                <p>Ab 16 Jahren</p>
+                <p>Zusammenhalt, Engagement und internationale Begegnungen.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- UNSERE ABENTEUER (CAROUSEL) -->
+      <section class="adventures" id="unsere-abenteuer">
+        <div class="container">
+          <h2>Unsere Abenteuer</h2>
+          <div class="carousel-container">
+            <div class="carousel">
+              <!-- BILD 1 -->
+              <div class="carousel-slide">
+                <img src="assets/images/carousel-1.jpg" alt="Abenteuer Bild 1" />
+              </div>
+              <!-- BILD 2 -->
+              <div class="carousel-slide">
+                <img src="assets/images/carousel-2.jpg" alt="Abenteuer Bild 2" />
+              </div>
+              <!-- BILD 3 -->
+              <div class="carousel-slide">
+                <img src="assets/images/carousel-3.jpg" alt="Abenteuer Bild 3" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-section">
+          <h4>Kontakt</h4>
+          <p>Email: info@pfadfinder.de</p>
+          <p>Telefon: 0123 456789</p>
+        </div>
+        <div class="footer-section">
+          <h4>Rechtliches</h4>
+          <a href="#">Impressum</a>
+          <a href="#">Datenschutz</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

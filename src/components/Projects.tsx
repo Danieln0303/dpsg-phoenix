@@ -1,24 +1,24 @@
-import React from 'react';
-import { Container, Carousel, Button } from 'react-bootstrap';
-import imgDsc00087 from '../assets/DSC00087.jpg';
-import imgDsc00088 from '../assets/DSC00088.jpg';
-import imgDsc00090 from '../assets/DSC00090.jpg';
+import React from "react";
+import { Container, Carousel, Button } from "react-bootstrap";
+import imgDsc00087 from "../assets/DSC00087.jpg";
+import imgDsc00088 from "../assets/DSC00088.jpg";
+import imgDsc00090 from "../assets/DSC00090.jpg";
 
 const projects = [
   {
     img: imgDsc00087,
-    title: 'Projekt 1',
-    description: 'Eine kurze Beschreibung des ersten Projekts.',
+    title: "Projekt 1",
+    description: "Eine kurze Beschreibung des ersten Projekts.",
   },
   {
     img: imgDsc00088,
-    title: 'Projekt 2',
-    description: 'Eine kurze Beschreibung des zweiten Projekts.',
+    title: "Projekt 2",
+    description: "Eine kurze Beschreibung des zweiten Projekts.",
   },
   {
     img: imgDsc00090,
-    title: 'Projekt 3',
-    description: 'Eine kurze Beschreibung des dritten Projekts.',
+    title: "Projekt 3",
+    description: "Eine kurze Beschreibung des dritten Projekts.",
   },
 ];
 

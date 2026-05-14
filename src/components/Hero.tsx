@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
-import { Container, Row, Col, Image } from 'react-bootstrap';
-import { clsx } from 'clsx';
+import React, { useState } from "react";
+import { Container, Row, Col, Image } from "react-bootstrap";
+import { clsx } from "clsx";
 
 import imgDsc00059 from "../assets/DSC00059.jpg";
 import imgDsc00075 from "../assets/DSC00075.jpg";
@@ -18,7 +18,8 @@ const Hero = () => {
         <Row className="align-items-center">
           <Col md={6}>
             <h1 className="display-1 fw-bold">
-              Wachse im <span className="text-warning">Team</span> und im <span className="text-success">Tun</span>
+              Wachse im <span className="text-warning">Team</span> und im{" "}
+              <span className="text-success">Tun</span>
             </h1>
             <p className="lead">Werde Teil unserer Abenteuer</p>
           </Col>
@@ -32,8 +33,8 @@ const Hero = () => {
                     fluid
                     rounded
                     className={clsx(
-                      'transform transition-all duration-500',
-                      hoveredImage === index ? 'scale-105 z-10' : ''
+                      "transform transition-all duration-500",
+                      hoveredImage === index ? "scale-105 z-10" : "",
                     )}
                     onMouseEnter={() => setHoveredImage(index)}
                     onMouseLeave={() => setHoveredImage(null)}

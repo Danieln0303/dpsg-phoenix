@@ -23,7 +23,9 @@ describe("cn utility", () => {
   });
 
   test("handles complex merging", () => {
-    expect(cn("text-red-500 bg-blue-500", "text-green-500")).toBe("bg-blue-500 text-green-500");
+    expect(cn("text-red-500 bg-blue-500", "text-green-500")).toBe(
+      "bg-blue-500 text-green-500",
+    );
   });
 
   test("handles undefined and null", () => {

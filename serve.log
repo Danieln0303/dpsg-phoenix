@@ -1,0 +1,25 @@
+ INFO  Accepting connections at http://localhost:3000
+ HTTP  5/14/2026 12:44:58 AM ::1 GET /
+ HTTP  5/14/2026 12:44:58 AM ::1 Returned 200 in 91 ms
+ HTTP  5/14/2026 12:44:58 AM ::1 GET /style.css
+ HTTP  5/14/2026 12:44:58 AM ::1 GET /assets/images/logo.png
+ HTTP  5/14/2026 12:44:58 AM ::1 GET /assets/images/hero.jpg
+ HTTP  5/14/2026 12:44:58 AM ::1 Returned 200 in 7 ms
+ HTTP  5/14/2026 12:44:58 AM ::1 Returned 200 in 15 ms
+ HTTP  5/14/2026 12:44:58 AM ::1 Returned 200 in 35 ms
+ HTTP  5/14/2026 12:44:58 AM ::1 GET /assets/images/about.jpg
+ HTTP  5/14/2026 12:44:58 AM ::1 Returned 200 in 9 ms
+ HTTP  5/14/2026 12:44:58 AM ::1 GET /assets/images/group-woelflinge.jpg
+ HTTP  5/14/2026 12:44:58 AM ::1 GET /assets/images/group-jupfi.jpg
+ HTTP  5/14/2026 12:44:58 AM ::1 GET /assets/images/group-pfadi.jpg
+ HTTP  5/14/2026 12:44:58 AM ::1 GET /assets/images/group-rover.jpg
+ HTTP  5/14/2026 12:44:58 AM ::1 GET /assets/images/carousel-1.jpg
+ HTTP  5/14/2026 12:44:58 AM ::1 GET /assets/images/carousel-2.jpg
+ HTTP  5/14/2026 12:44:58 AM ::1 Returned 200 in 27 ms
+ HTTP  5/14/2026 12:44:58 AM ::1 Returned 200 in 28 ms
+ HTTP  5/14/2026 12:44:58 AM ::1 Returned 200 in 27 ms
+ HTTP  5/14/2026 12:44:58 AM ::1 Returned 200 in 27 ms
+ HTTP  5/14/2026 12:44:58 AM ::1 Returned 200 in 52 ms
+ HTTP  5/14/2026 12:44:58 AM ::1 Returned 200 in 42 ms
+ HTTP  5/14/2026 12:44:58 AM ::1 GET /assets/images/carousel-3.jpg
+ HTTP  5/14/2026 12:44:58 AM ::1 Returned 200 in 61 ms

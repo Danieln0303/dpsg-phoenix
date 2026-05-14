@@ -4,24 +4,68 @@ import imgPhxLogoTransparent1 from "figma:asset/5174fb93f5743f00f1d99636a8309135
 function Frame1() {
   return (
     <div className="absolute bottom-[106.75px] content-stretch flex flex-col font-['Poppins:Regular',sans-serif] items-start leading-[normal] left-[calc(65.63%-25.5px)] not-italic text-[16px] text-[rgba(251,249,237,0.5)] translate-x-[-50%] w-[197px]">
-      <p className="aspect-[141/24] relative shrink-0 w-full">Anmeldeformular</p>
-      <p className="aspect-[147/24] relative shrink-0 w-full">Lastschriftmandat</p>
-      <p className="aspect-[185/24] relative shrink-0 w-full">Sommerlager Packliste</p>
+      <p className="aspect-[141/24] relative shrink-0 w-full">
+        Anmeldeformular
+      </p>
+      <p className="aspect-[147/24] relative shrink-0 w-full">
+        Lastschriftmandat
+      </p>
+      <p className="aspect-[185/24] relative shrink-0 w-full">
+        Sommerlager Packliste
+      </p>
     </div>
   );
 }
 
 function Phoenix() {
   return (
-    <div className="absolute bottom-[100.36px] h-[123.642px] left-[calc(50%-0.27px)] translate-x-[-50%] w-[97.467px]" data-name="Phoenix">
+    <div
+      className="absolute bottom-[100.36px] h-[123.642px] left-[calc(50%-0.27px)] translate-x-[-50%] w-[97.467px]"
+      data-name="Phoenix"
+    >
       <div className="absolute inset-[-0.4%_-0.51%]">
-        <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 99 125">
+        <svg
+          className="block size-full"
+          fill="none"
+          preserveAspectRatio="none"
+          viewBox="0 0 99 125"
+        >
           <g id="Phoenix">
-            <path d={svgPaths.p4b5b3f0} fill="var(--fill-0, #E87816)" id="Vector" stroke="var(--stroke-4, #E87816)" strokeMiterlimit="10" />
-            <path d={svgPaths.p76f6e00} fill="var(--fill-0, #E87816)" id="Vector_2" stroke="var(--stroke-4, #E87816)" strokeMiterlimit="10" />
-            <path d={svgPaths.p1f583a00} fill="var(--fill-0, #E87816)" id="Vector_3" stroke="var(--stroke-4, #E87816)" strokeMiterlimit="10" />
-            <path d={svgPaths.pe9ba680} fill="var(--fill-0, #E87816)" id="Vector_4" stroke="var(--stroke-4, #E87816)" strokeMiterlimit="10" />
-            <path d={svgPaths.p2e353870} fill="var(--fill-0, #E87816)" id="Vector_5" stroke="var(--stroke-4, #E87816)" strokeMiterlimit="10" />
+            <path
+              d={svgPaths.p4b5b3f0}
+              fill="var(--fill-0, #E87816)"
+              id="Vector"
+              stroke="var(--stroke-4, #E87816)"
+              strokeMiterlimit="10"
+            />
+            <path
+              d={svgPaths.p76f6e00}
+              fill="var(--fill-0, #E87816)"
+              id="Vector_2"
+              stroke="var(--stroke-4, #E87816)"
+              strokeMiterlimit="10"
+            />
+            <path
+              d={svgPaths.p1f583a00}
+              fill="var(--fill-0, #E87816)"
+              id="Vector_3"
+              stroke="var(--stroke-4, #E87816)"
+              strokeMiterlimit="10"
+            />
+            <path
+              d={svgPaths.pe9ba680}
+              fill="var(--fill-0, #E87816)"
+              id="Vector_4"
+              stroke="var(--stroke-4, #E87816)"
+              strokeMiterlimit="10"
+            />
+            <path
+              d={svgPaths.p2e353870}
+              fill="var(--fill-0, #E87816)"
+              id="Vector_5"
+              stroke="var(--stroke-4, #E87816)"
+              strokeMiterlimit="10"
+            />
           </g>
         </svg>
       </div>
@@ -32,20 +76,38 @@ function Phoenix() {
 function Frame2() {
   return (
     <div className="absolute bottom-[76px] content-stretch flex flex-col font-['Poppins:Regular',sans-serif] gap-[7px] items-start leading-[normal] left-[calc(34.38%+25.5px)] not-italic text-[16px] translate-x-[-50%] w-[129px]">
-      <p className="h-[25px] relative shrink-0 text-[rgba(250,244,225,0.6)] w-[95px]">Rechtliches</p>
-      <p className="relative shrink-0 text-[rgba(255,255,255,0.6)] text-nowrap">dpsg-berlin.de</p>
-      <p className="h-[25px] relative shrink-0 text-[rgba(250,244,225,0.6)] w-[121px]">dpsg.de</p>
-      <p className="h-[27px] relative shrink-0 text-[rgba(250,244,225,0.6)] w-[129px]">Jugend-netz.de</p>
+      <p className="h-[25px] relative shrink-0 text-[rgba(250,244,225,0.6)] w-[95px]">
+        Rechtliches
+      </p>
+      <p className="relative shrink-0 text-[rgba(255,255,255,0.6)] text-nowrap">
+        dpsg-berlin.de
+      </p>
+      <p className="h-[25px] relative shrink-0 text-[rgba(250,244,225,0.6)] w-[121px]">
+        dpsg.de
+      </p>
+      <p className="h-[27px] relative shrink-0 text-[rgba(250,244,225,0.6)] w-[129px]">
+        Jugend-netz.de
+      </p>
     </div>
   );
 }
 
 function Footer() {
   return (
-    <div className="absolute bottom-0 contents left-1/2 translate-x-[-50%]" data-name="footer">
-      <div className="absolute bg-[#4b231d] bottom-0 h-[292px] left-1/2 translate-x-[-50%] w-[1440px]" data-name="footer leiste" />
-      <p className="absolute bottom-[228px] font-['Poppins:Regular',sans-serif] leading-[normal] left-[calc(34.38%-38px)] not-italic text-[16px] text-nowrap text-white translate-y-[100%]">Seiten</p>
-      <p className="absolute bottom-[228px] font-['Poppins:Regular',sans-serif] leading-[normal] left-[calc(59.38%-34px)] not-italic text-[16px] text-nowrap text-white translate-y-[100%]">Formulare</p>
+    <div
+      className="absolute bottom-0 contents left-1/2 translate-x-[-50%]"
+      data-name="footer"
+    >
+      <div
+        className="absolute bg-[#4b231d] bottom-0 h-[292px] left-1/2 translate-x-[-50%] w-[1440px]"
+        data-name="footer leiste"
+      />
+      <p className="absolute bottom-[228px] font-['Poppins:Regular',sans-serif] leading-[normal] left-[calc(34.38%-38px)] not-italic text-[16px] text-nowrap text-white translate-y-[100%]">
+        Seiten
+      </p>
+      <p className="absolute bottom-[228px] font-['Poppins:Regular',sans-serif] leading-[normal] left-[calc(59.38%-34px)] not-italic text-[16px] text-nowrap text-white translate-y-[100%]">
+        Formulare
+      </p>
       <Frame1 />
       <Phoenix />
       <Frame2 />
@@ -95,7 +157,9 @@ function Group1() {
       <button className="absolute block cursor-pointer font-['Poppins:Regular',sans-serif] leading-[0] left-[calc(6.25%+35px)] not-italic text-[#4b231d] text-[20px] text-left top-[532px] w-[274px]">
         <ol className="list-decimal" start="6">
           <li className="ms-[30px]">
-            <span className="leading-[99.57%]">Rein informatorischer Besuch unserer Website</span>
+            <span className="leading-[99.57%]">
+              Rein informatorischer Besuch unserer Website
+            </span>
           </li>
         </ol>
       </button>
@@ -113,12 +177,30 @@ function Group1() {
           </li>
         </ol>
       </button>
-      <div className="absolute flex h-[500px] items-center justify-center left-[calc(25%+75px)] top-[203px] w-px" style={{ "--transform-inner-width": "0", "--transform-inner-height": "0" } as React.CSSProperties}>
+      <div
+        className="absolute flex h-[500px] items-center justify-center left-[calc(25%+75px)] top-[203px] w-px"
+        style={
+          {
+            "--transform-inner-width": "0",
+            "--transform-inner-height": "0",
+          } as React.CSSProperties
+        }
+      >
         <div className="flex-none rotate-[90deg]">
           <div className="h-px relative w-[500px]">
             <div className="absolute inset-[-100%_0]">
-              <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 500 3">
-                <path d={svgPaths.p493d0c0} id="Line 5" stroke="var(--stroke-0, #4B231D)" strokeWidth="2" />
+              <svg
+                className="block size-full"
+                fill="none"
+                preserveAspectRatio="none"
+                viewBox="0 0 500 3"
+              >
+                <path
+                  d={svgPaths.p493d0c0}
+                  id="Line 5"
+                  stroke="var(--stroke-0, #4B231D)"
+                  strokeWidth="2"
+                />
               </svg>
             </div>
           </div>
@@ -131,8 +213,15 @@ function Group1() {
 function Group() {
   return (
     <div className="absolute contents left-[calc(6.25%-17px)] top-[7px]">
-      <div className="absolute h-[49.763px] left-[calc(6.25%-17px)] top-[12.8px] w-[40.522px]" data-name="Phx_Logo_transparent 1">
-        <img alt="" className="absolute inset-0 max-w-none object-50%-50% object-cover pointer-events-none size-full" src={imgPhxLogoTransparent1} />
+      <div
+        className="absolute h-[49.763px] left-[calc(6.25%-17px)] top-[12.8px] w-[40.522px]"
+        data-name="Phx_Logo_transparent 1"
+      >
+        <img
+          alt=""
+          className="absolute inset-0 max-w-none object-50%-50% object-cover pointer-events-none size-full"
+          src={imgPhxLogoTransparent1}
+        />
       </div>
       <div className="absolute flex flex-col font-['Poppins:Bold',sans-serif] h-[61.285px] justify-center leading-[0] left-[calc(6.25%+33.52px)] not-italic text-[#4b231d] text-[24px] top-[37.64px] translate-y-[-50%] w-[190.481px]">
         <p className="leading-[32px]">DPSG-Phoenix</p>
@@ -159,8 +248,20 @@ function Header() {
       <Frame />
       <div className="absolute h-0 left-0 top-[75px] w-[1440px]">
         <div className="absolute inset-[-0.5px_0_0_0]">
-          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1440 1">
-            <line id="Line 6" stroke="var(--stroke-0, #4B231D)" strokeWidth="0.5" x2="1440" y1="0.25" y2="0.25" />
+          <svg
+            className="block size-full"
+            fill="none"
+            preserveAspectRatio="none"
+            viewBox="0 0 1440 1"
+          >
+            <line
+              id="Line 6"
+              stroke="var(--stroke-0, #4B231D)"
+              strokeWidth="0.5"
+              x2="1440"
+              y1="0.25"
+              y2="0.25"
+            />
           </svg>
         </div>
       </div>
@@ -174,7 +275,9 @@ export default function ImpressumV() {
       <Group1 />
       <Header />
       <div className="absolute font-['Poppins:Regular',sans-serif] leading-[normal] left-[calc(37.5%+8px)] not-italic text-[#4b231d] text-[0px] top-[203px] w-[761px]">
-        <p className="font-['Poppins:Bold',sans-serif] mb-0 text-[20px]">1. Datenschutzerklärung</p>
+        <p className="font-['Poppins:Bold',sans-serif] mb-0 text-[20px]">
+          1. Datenschutzerklärung
+        </p>
         <p className="mb-0 text-[20px]">&nbsp;</p>
         <p className="mb-0 text-[16px]">{`Diese Datenschutzerklärung unterrichtet dich gemäß Art. 13 DS-GVO analog dazu § 15 KDG über Art und Weise und die Hintergründe der Verarbeitung deiner personenbezogenen Daten über die Website [www.dpsg-phoenix.de](https://www.dpsg-phoenix.de) (nachfolgend „Website“) und über die dir zustehenden Rechte.   `}</p>
         <p className="mb-0 text-[16px]"> </p>
@@ -184,7 +287,9 @@ export default function ImpressumV() {
         <p className="mb-0 text-[16px]">&nbsp;</p>
         <p className="mb-0 text-[20px]">
           {" "}
-          <span className="font-['Poppins:Bold',sans-serif] not-italic">2. Verantwortliche/r</span>
+          <span className="font-['Poppins:Bold',sans-serif] not-italic">
+            2. Verantwortliche/r
+          </span>
         </p>
         <p className="mb-0 text-[20px]">&nbsp;</p>
         <p className="mb-0 text-[16px]">{`Verantwortliche gemäß Art. 4 Nr. 7 DS-GVO bzw. § 4 Nr. 9 KDG ist: `}</p>
@@ -198,7 +303,9 @@ export default function ImpressumV() {
         <p className="mb-0 text-[16px]">{`Kontakt: [vorstand@dpsg-phoenix.de](mailto:vorstand@dpsg-phoenix.de) `}</p>
         <p className="mb-0 text-[16px]">&nbsp;</p>
         <p className="mb-0 text-[16px]"> </p>
-        <p className="font-['Poppins:Bold',sans-serif] mb-0 text-[20px]">3. Eure Betroffenenrechte</p>
+        <p className="font-['Poppins:Bold',sans-serif] mb-0 text-[20px]">
+          3. Eure Betroffenenrechte
+        </p>
         <p className="mb-0 text-[16px]">&nbsp;</p>
         <p className="mb-0 text-[16px]">{` Ihr habt nach der DS-GVO und dem KDG (§§ 17 ff. KDG) folgende Rechte hinsichtlich der euch betreffenden personenbezogenen Daten: `}</p>
         <p className="mb-0 text-[16px]"> </p>
@@ -212,7 +319,9 @@ export default function ImpressumV() {
         <p className="mb-0 text-[16px]">{`Du hast zudem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde bzw. der Datenschutzaufsicht (§§ 42 ff. KDG) über die Verarbeitung deiner personenbezogenen Daten zu beschweren. `}</p>
         <p className="mb-0 text-[20px]"> </p>
         <p className="mb-0 text-[20px]"> </p>
-        <p className="font-['Poppins:Bold',sans-serif] mb-0 text-[20px]">4. Kontaktanfragen</p>
+        <p className="font-['Poppins:Bold',sans-serif] mb-0 text-[20px]">
+          4. Kontaktanfragen
+        </p>
         <p className="mb-0 text-[20px]"> </p>
         <p className="mb-0 text-[16px]">{`Bei Anfragen über unsere dir zur Verfügung gestellte E-Mail-Adresse verarbeiten wir die von dir freiwillig übermittelten personenbezogenen Daten ausschließlich dazu, deine Anfrage zu bearbeiten, zu beantworten oder mit dir in Verbindung zu treten.   `}</p>
         <p className="mb-0 text-[16px]"> </p>
@@ -220,12 +329,16 @@ export default function ImpressumV() {
         <p className="mb-0 text-[16px]"> </p>
         <p className="mb-0 text-[16px]">{`Rechtsgrundlage für diese Verarbeitung ist Art. 6 Abs. 1 lit. b DS-GVO bzw. § 6 Abs. 1 lit. c KDG. `}</p>
         <p className="mb-0 text-[20px]">&nbsp;</p>
-        <p className="font-['Poppins:Bold',sans-serif] mb-0 text-[20px]">5. Links zu anderen Websites</p>
+        <p className="font-['Poppins:Bold',sans-serif] mb-0 text-[20px]">
+          5. Links zu anderen Websites
+        </p>
         <p className="mb-0 text-[16px]">&nbsp;</p>
         <p className="mb-0 text-[16px]">{`Unsere Website kann Links zu anderen Websites enthalten, einschließlich deren Datenschutzerklärungen und Datenschutzrichtlinien.   `}</p>
         <p className="mb-0 text-[16px]">{`Wir übernehmen keine Haftung oder Verantwortung für diese, nicht im Zusammenhang mit unserer Website stehenden, Erklärungen und Richtlinien. `}</p>
         <p className="mb-0 text-[20px]">&nbsp;</p>
-        <p className="font-['Poppins:Bold',sans-serif] mb-0 text-[20px]">6. Rein informatorischer Besuch unserer Website</p>
+        <p className="font-['Poppins:Bold',sans-serif] mb-0 text-[20px]">
+          6. Rein informatorischer Besuch unserer Website
+        </p>
         <p className="mb-0 text-[20px]"> </p>
         <p className="mb-0 text-[16px]">{`Bei einem informatorischen Besuch unserer Website erfassen wir automatisiert folgende Daten und Informationen vom Computersystem des aufrufenden Rechners: `}</p>
         <p className="mb-0 text-[16px]"> </p>
@@ -254,7 +367,9 @@ export default function ImpressumV() {
         <p className="mb-0 text-[16px]"> </p>
         <p className="mb-0 text-[16px]">{`Im Übrigen erheben wir personenbezogene Daten nur, wenn du uns diese freiwillig zur Verfügung stellst, z. B. bei der Eröffnung eines Benutzerkontos, der Registrierung für einen Newsletter oder einer Kontaktanfrage. Du kannst die Website auch ohne Preisgabe personenbezogener Daten besuchen, allerdings können bestimmte Funktionen eingeschränkt sein. `}</p>
         <p className="mb-0 text-[20px]"> </p>
-        <p className="font-['Poppins:Bold',sans-serif] mb-0 text-[20px]">7. Hoster</p>
+        <p className="font-['Poppins:Bold',sans-serif] mb-0 text-[20px]">
+          7. Hoster
+        </p>
         <p className="mb-0 text-[20px]"> </p>
         <p className="mb-0 text-[16px]">{`Diese Website wird gehostet beim Jugendnetz Berlin   `}</p>
         <p className="mb-0 text-[16px]">{`([www.jugendnetz-berlin.de](https://www.jugendnetz-berlin.de)).   `}</p>
@@ -263,7 +378,9 @@ export default function ImpressumV() {
         <p className="mb-0 text-[20px]"> </p>
         <p className="mb-0 text-[20px]">
           {" "}
-          <span className="font-['Poppins:Bold',sans-serif] not-italic">8. Impressum</span>
+          <span className="font-['Poppins:Bold',sans-serif] not-italic">
+            8. Impressum
+          </span>
         </p>
         <p className="mb-0 text-[20px]"> </p>
         <p className="mb-0 text-[16px]">{`DPSG Stamm Phoenix   `}</p>

@@ -20,12 +20,7 @@ export default function App() {
       page === "impressum"
     ) {
       setCurrentPage(
-        page as
-          | "home"
-          | "about"
-          | "groups"
-          | "adventures"
-          | "impressum",
+        page as "home" | "about" | "groups" | "adventures" | "impressum",
       );
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
@@ -36,18 +31,14 @@ export default function App() {
       {currentPage === "home" && (
         <StartseiteInteractive onNavigate={handleNavigate} />
       )}
-      {currentPage === "about" && (
-        <WerWirSind onNavigate={handleNavigate} />
-      )}
+      {currentPage === "about" && <WerWirSind onNavigate={handleNavigate} />}
       {currentPage === "groups" && (
         <UnsereGruppen onNavigate={handleNavigate} />
       )}
       {currentPage === "adventures" && (
         <UnsereAbenteuer onNavigate={handleNavigate} />
       )}
-      {currentPage === "impressum" && (
-        <Impressum onNavigate={handleNavigate} />
-      )}
+      {currentPage === "impressum" && <Impressum onNavigate={handleNavigate} />}
     </>
   );
 }

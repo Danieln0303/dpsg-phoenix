@@ -1,34 +1,221 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Startseite für Pfadfindergruppe</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER & NAVIGATION START -->
+    <header>
+      <div class="container header-content">
+        <div class="logo">
+          <img src="assets/images/logo.png" alt="Pfadfinder Logo" />
+          <span class="logo-text">Pfadfinder Stamm Phoenix</span>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#about">Wer wir sind</a></li>
+            <li><a href="#groups">Unsere Gruppen</a></li>
+            <li><a href="#gallery">Abenteuer</a></li>
+            <li><a href="#contact" class="btn-primary">Kontakt</a></li>
+          </ul>
+        </nav>
+        <button class="mobile-menu-toggle" aria-label="Menü umschalten">
+          ☰
+        </button>
+      </div>
+    </header>
+    <!-- HEADER & NAVIGATION END -->
 
-  <!DOCTYPE html>
-  <html lang="en">
-    <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Startseite für Pfadfindergruppe</title>
-      <style>
-        /* Basic reset */
-        body {
-          margin: 0;
-          padding: 0;
-          width: 100%;
-          overflow-x: hidden;
-          background-color: white; /* Ensure background is white */
-        }
-        
-        /* Ensure root takes full width and centers content */
-        #root {
-          width: 100%;
-          max-width: 100%;
-          margin: 0 auto;
-          padding: 0;
-          display: block;
-        }
-      </style>
-    </head>
+    <main>
+      <!-- HERO SECTION START -->
+      <section id="hero" class="hero">
+        <div class="hero-bg">
+          <img src="assets/images/hero.jpg" alt="Pfadfinder im Lager" />
+        </div>
+        <div class="hero-content container">
+          <h1>Abenteuer erleben. Gemeinschaft spüren.</h1>
+          <p>
+            Sei dabei und entdecke die Natur mit uns! Wir sind der Pfadfinder
+            Stamm Phoenix.
+          </p>
+          <div class="hero-actions">
+            <a href="#groups" class="btn-primary">Mitmachen</a>
+            <a href="#about" class="btn-secondary">Mehr erfahren</a>
+          </div>
+        </div>
+      </section>
+      <!-- HERO SECTION END -->
 
-    <body>
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-    </body>
-  </html>
-  
+      <!-- ABOUT SECTION START -->
+      <section id="about" class="about container">
+        <div class="about-grid">
+          <div class="about-text">
+            <h2>Wer wir sind</h2>
+            <p>
+              Wir sind ein aktiver Pfadfinderstamm, der Kindern und Jugendlichen
+              die Möglichkeit bietet, die Natur zu erkunden, Verantwortung zu
+              übernehmen und echte Freundschaften zu knüpfen. Egal ob am
+              Lagerfeuer, auf Haijk oder in der wöchentlichen Gruppenstunde –
+              bei uns steht Gemeinschaft an erster Stelle.
+            </p>
+          </div>
+          <div class="about-image">
+            <!-- Tausche dieses Bild aus, um das Foto im "Wer wir sind" Bereich zu ändern -->
+            <img
+              src="assets/images/about.jpg"
+              alt="Pfadfinder am Lagerfeuer"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- ABOUT SECTION END -->
+
+      <!-- GROUPS SECTION START -->
+      <section id="groups" class="groups">
+        <div class="container">
+          <h2 class="text-center">Unsere Gruppen</h2>
+          <div class="groups-grid">
+            <!-- WÖLFLINGE -->
+            <article class="group-card card-woelflinge">
+              <div class="group-image">
+                <img
+                  src="assets/images/group-woelflinge.jpg"
+                  alt="Wölflinge"
+                  loading="lazy"
+                />
+              </div>
+              <div class="group-content">
+                <h3>Wölflinge</h3>
+                <span class="age-badge">7 - 10 Jahre</span>
+                <p>Entdecken, spielen und die Welt mit eigenen Augen sehen.</p>
+                <div class="group-info">
+                  <strong>Freitags, 16:00 - 17:30 Uhr</strong>
+                </div>
+              </div>
+            </article>
+
+            <!-- JUNGPFADFINDER -->
+            <article class="group-card card-jupfi">
+              <div class="group-image">
+                <img
+                  src="assets/images/group-jupfi.jpg"
+                  alt="Jungpfadfinder"
+                  loading="lazy"
+                />
+              </div>
+              <div class="group-content">
+                <h3>Jungpfadfinder</h3>
+                <span class="age-badge">10 - 13 Jahre</span>
+                <p>Abenteuer erleben und erste eigene Schritte wagen.</p>
+                <div class="group-info">
+                  <strong>Donnerstags, 17:30 - 19:00 Uhr</strong>
+                </div>
+              </div>
+            </article>
+
+            <!-- PFADFINDER -->
+            <article class="group-card card-pfadi">
+              <div class="group-image">
+                <img
+                  src="assets/images/group-pfadi.jpg"
+                  alt="Pfadfinder"
+                  loading="lazy"
+                />
+              </div>
+              <div class="group-content">
+                <h3>Pfadfinder</h3>
+                <span class="age-badge">13 - 16 Jahre</span>
+                <p>
+                  Wag es! Eigene Projekte planen und Verantwortung übernehmen.
+                </p>
+                <div class="group-info">
+                  <strong>Mittwochs, 18:30 - 20:00 Uhr</strong>
+                </div>
+              </div>
+            </article>
+
+            <!-- ROVER -->
+            <article class="group-card card-rover">
+              <div class="group-image">
+                <img
+                  src="assets/images/group-rover.jpg"
+                  alt="Rover"
+                  loading="lazy"
+                />
+              </div>
+              <div class="group-content">
+                <h3>Rover</h3>
+                <span class="age-badge">16 - 20 Jahre</span>
+                <p>
+                  Grenzen erfahren, Gesellschaft gestalten und international
+                  unterwegs sein.
+                </p>
+                <div class="group-info">
+                  <strong>Dienstags, 19:30 - 21:00 Uhr</strong>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <!-- GROUPS SECTION END -->
+
+      <!-- GALLERY/CAROUSEL SECTION START -->
+      <!-- ANLEITUNG FÜR UPDATES: Füge einfach weitere <img> Tags in den .carousel-track Container ein, um neue Bilder hinzuzufügen. -->
+      <section id="gallery" class="gallery container">
+        <h2 class="text-center">Unsere Abenteuer</h2>
+        <div class="carousel-container">
+          <div class="carousel-track">
+            <img
+              src="assets/images/carousel-1.jpg"
+              alt="Pfadfinder Aktion 1"
+              loading="lazy"
+            />
+            <img
+              src="assets/images/carousel-2.jpg"
+              alt="Pfadfinder Aktion 2"
+              loading="lazy"
+            />
+            <img
+              src="assets/images/carousel-3.jpg"
+              alt="Pfadfinder Aktion 3"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- GALLERY/CAROUSEL SECTION END -->
+    </main>
+
+    <!-- FOOTER START -->
+    <footer id="contact">
+      <div class="container footer-content">
+        <div class="footer-contact">
+          <h3>Kontakt</h3>
+          <p>Pfadfinder Stamm Phoenix</p>
+          <p>Musterstraße 123</p>
+          <p>12345 Musterstadt</p>
+          <p>
+            Email:
+            <a href="mailto:info@stamm-phoenix.de">info@stamm-phoenix.de</a>
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>Rechtliches</h3>
+          <ul>
+            <li><a href="#impressum">Impressum</a></li>
+            <li><a href="#datenschutz">Datenschutz</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Pfadfinder Stamm Phoenix. Alle Rechte vorbehalten.</p>
+      </div>
+    </footer>
+    <!-- FOOTER END -->
+  </body>
+</html>

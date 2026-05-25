@@ -1,34 +1,104 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Startseite für Pfadfindergruppe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
-  <!DOCTYPE html>
-  <html lang="en">
-    <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Startseite für Pfadfindergruppe</title>
-      <style>
-        /* Basic reset */
-        body {
-          margin: 0;
-          padding: 0;
-          width: 100%;
-          overflow-x: hidden;
-          background-color: white; /* Ensure background is white */
-        }
+  <!-- HEADER BEREICH -->
+  <header>
+    <div class="logo">
+      <a href="/" aria-label="Zur Startseite">
+        <img src="assets/images/logo.png" alt="DPSG Phoenix Logo" />
+      </a>
+    </div>
+    <nav aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="#gruppen">Unsere Gruppen</a></li>
+        <li><a href="#abenteuer">Abenteuer</a></li>
+        <li><a href="#mitmachen">Mitmachen</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HAUPTINHALT -->
+  <main>
+
+    <!-- HERO BEREICH -->
+    <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Willkommen beim Stamm Phoenix!</h1>
+      <p>Wir sind die DPSG Pfadfinder aus [Ort]. Entdecke mit uns die Natur, erlebe Abenteuer und finde neue Freunde!</p>
+      <a href="#mitmachen" class="btn">Jetzt Mitmachen</a>
+    </section>
+
+    <!-- BILDER CAROUSEL (EINFACH ZU BEARBEITEN) -->
+    <!-- Fügen Sie hier einfach weitere <img> Tags hinzu, um Bilder zum Karussell hinzuzufügen -->
+    <section class="carousel-section" aria-label="Bildergalerie">
+      <div class="carousel" tabindex="0">
+        <img src="assets/images/carousel-1.jpg" alt="Pfadfinder im Zeltlager" />
+        <img src="assets/images/carousel-2.jpg" alt="Gruppenbild am Lagerfeuer" />
+        <img src="assets/images/carousel-3.jpg" alt="Wanderung im Wald" />
+      </div>
+    </section>
+
+    <!-- UNSERE GRUPPEN (KATEGORIEN) -->
+    <section id="gruppen" aria-labelledby="gruppen-title">
+      <h2 id="gruppen-title" style="text-align: center; margin-top: 3rem;">Unsere Altersstufen</h2>
+      <div class="categories">
         
-        /* Ensure root takes full width and centers content */
-        #root {
-          width: 100%;
-          max-width: 100%;
-          margin: 0 auto;
-          padding: 0;
-          display: block;
-        }
-      </style>
-    </head>
+        <!-- WÖLFLINGE -->
+        <article class="category-card woelflinge">
+          <h3>Wölflinge</h3>
+          <p>7 - 10 Jahre</p>
+          <p>Entdecke die Welt spielerisch und lerne die Natur kennen.</p>
+        </article>
 
-    <body>
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-    </body>
-  </html>
-  
+        <!-- JUNGPFADFINDER -->
+        <article class="category-card jungpfadfinder">
+          <h3>Jungpfadfinder</h3>
+          <p>10 - 13 Jahre</p>
+          <p>Erlebe erste eigene Abenteuer und übernimm Verantwortung im Trupp.</p>
+        </article>
+
+        <!-- PFADFINDER -->
+        <article class="category-card pfadfinder">
+          <h3>Pfadfinder</h3>
+          <p>13 - 16 Jahre</p>
+          <p>Wag es! Entwickle deinen eigenen Stil und plane größere Projekte.</p>
+        </article>
+
+        <!-- ROVER -->
+        <article class="category-card rover">
+          <h3>Rover</h3>
+          <p>16 - 20 Jahre</p>
+          <p>Unterwegs sein, eigene Wege finden und die Gesellschaft aktiv mitgestalten.</p>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER BEREICH -->
+  <footer>
+    <p>&copy; 2024 DPSG Stamm Phoenix. Alle Rechte vorbehalten.</p>
+    <p>
+      <a href="#">Impressum</a> | <a href="#">Datenschutz</a>
+    </p>
+    <!-- SOCIAL MEDIA BUTTONS (MIT ARIA-LABEL) -->
+    <div style="margin-top: 1rem;">
+      <button aria-label="Facebook" style="background: none; border: none; cursor: pointer; color: var(--off-white);">
+        <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+      </button>
+      <button aria-label="Instagram" style="background: none; border: none; cursor: pointer; color: var(--off-white);">
+         <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+      </button>
+    </div>
+  </footer>
+
+</body>
+</html>

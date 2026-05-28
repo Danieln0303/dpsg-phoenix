@@ -1,34 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Startseite für Pfadfindergruppe - DPSG Phoenix</title>
 
-  <!DOCTYPE html>
-  <html lang="en">
-    <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Startseite für Pfadfindergruppe</title>
-      <style>
-        /* Basic reset */
-        body {
-          margin: 0;
-          padding: 0;
-          width: 100%;
-          overflow-x: hidden;
-          background-color: white; /* Ensure background is white */
-        }
-        
-        /* Ensure root takes full width and centers content */
-        #root {
-          width: 100%;
-          max-width: 100%;
-          margin: 0 auto;
-          padding: 0;
-          display: block;
-        }
-      </style>
-    </head>
+  <!-- FONT INCLUDE -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <body>
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-    </body>
-  </html>
-  
+  <!-- CSS INCLUDE -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER NAVIGATION -->
+  <header>
+    <div class="container flex items-center justify-between">
+      <div class="logo-container flex items-center gap-1">
+        <!-- EDIT LOGO HERE -->
+        <img src="assets/images/logo.png" alt="DPSG Phoenix Logo" />
+        <h3>DPSG-Phoenix</h3>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#about">Wer wir sind</a></li>
+          <li><a href="#groups">Unsere Gruppen</a></li>
+          <li><a href="#adventures">Unsere Abenteuer</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <!-- EDIT HERO TEXT HERE -->
+          <h1>Willkommen beim Stamm Phoenix</h1>
+          <p>Entdecke Abenteuer, Gemeinschaft und Verantwortung.</p>
+          <br/>
+          <a href="#join" class="btn btn-primary">Werde Teil unseres Stammes</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="container">
+      <h2>Wer wir sind</h2>
+      <div class="grid grid-cols-2 items-center">
+        <div class="about-card">
+          <!-- EDIT ABOUT TEXT HERE -->
+          <p>
+            Wir sind der Stamm Phoenix im Diözesanverband Berlin der Deutschen Pfadfinder*Innenschaft Sankt Georg (DPSG). Unser Stamm wurde 2007 in der Gemeinde St. Ludwig gegründet und geht auf die Stämme Heilig Kreuz und Maximilian Kolbe zurück. Als Teil der DPSG bieten wir jungen Menschen einen Ort, an dem sie Gemeinschaft finden, sich weiterentwickeln und spannende Abenteuer erleben können.
+          </p>
+          <br/>
+          <p>
+            Unsere Gruppenstunden finden einmal wöchentlich in unseren Räumen in der Johann-Georg-Straße 8, 10709 Berlin statt.
+          </p>
+        </div>
+        <div>
+          <!-- EDIT ABOUT IMAGE HERE -->
+          <img src="assets/images/about-us.jpg" alt="Pfadfinder in der Natur" style="width: 100%; border-radius: 10px;" />
+        </div>
+      </div>
+    </section>
+
+    <!-- GROUPS SECTION -->
+    <section id="groups" class="container">
+      <h2>Unsere Gruppen</h2>
+      <div class="grid grid-cols-4">
+        <!-- EDIT GROUP CARDS HERE -->
+        <div class="group-card bg-orange">
+          <h3>Wölflinge</h3>
+          <p>6-9 Jahre</p>
+          <p>Mo. 17:00 - 18:30</p>
+        </div>
+        <div class="group-card bg-blue">
+          <h3>Jungpfadfinder</h3>
+          <p>9-12 Jahre</p>
+          <p>Do. 17:30 - 19:00</p>
+        </div>
+        <div class="group-card bg-green">
+          <h3>Pfadis</h3>
+          <p>12-16 Jahre</p>
+          <p>Mi. 18:30 - 20:00</p>
+        </div>
+        <div class="group-card bg-red">
+          <h3>Rover</h3>
+          <p>Ü16 Jährige</p>
+          <p>Di. 19:00 - 20:30</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS / CAROUSEL SECTION -->
+    <section id="adventures" class="projects">
+      <div class="container">
+        <h2>Unsere Abenteuer</h2>
+        <!--
+          IMAGE CAROUSEL:
+          TO ADD OR REMOVE IMAGES, SIMPLY ADD OR REMOVE <img> TAGS BELOW
+        -->
+        <div class="carousel-wrapper" tabindex="0" aria-label="Bildergalerie">
+          <!-- ADD IMAGES HERE -->
+          <img src="assets/images/carousel-1.jpg" alt="Lagerfeuer" loading="lazy" />
+          <img src="assets/images/carousel-2.jpg" alt="Zeltlager" loading="lazy" />
+          <img src="assets/images/carousel-3.jpg" alt="Wanderung" loading="lazy" />
+          <img src="assets/images/carousel-4.jpg" alt="Gruppenbild" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN US SECTION -->
+    <section id="join" class="container text-center" style="margin-top: 4rem; margin-bottom: 4rem;">
+      <h2>Werde Teil unseres Stammes</h2>
+      <div class="about-card" style="display: inline-block; text-align: left; max-width: 800px; margin: 0 auto;">
+        <!-- EDIT JOIN TEXT HERE -->
+        <p>
+          Du suchst ein Umfeld, in dem Abenteuer, Gemeinschaft und Verantwortung zusammengehören? Bei uns findest du Freundschaften, die bleiben, Aktivitäten, die dich fordern, und Erfahrungen, die dich wachsen lassen.
+        </p>
+        <br/>
+        <p>
+          Wenn du neugierig geworden bist, lade unser <a href="#">Anmeldeformular</a> herunter oder schreibe uns eine E-Mail an vorstand@dpsg-phoenix.de.
+        </p>
+        <div class="text-center" style="margin-top: 2rem;">
+          <a href="#" class="btn btn-primary" aria-label="Anmeldeformular herunterladen">Anmeldeformular</a>
+          <!-- ARIA LABEL ADDED FOR ICON-ONLY OR SIMILAR BUTTONS -->
+          <button class="btn btn-secondary" aria-label="Nachricht senden" style="margin-left: 1rem;">&#x2709; Kontakt</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container grid grid-cols-2">
+      <div style="text-align: left;">
+        <p><strong>DPSG Phoenix</strong></p>
+        <p>Johann-Georg-Straße 8</p>
+        <p>10709 Berlin</p>
+      </div>
+      <div style="text-align: right;">
+        <p><a href="#">Impressum</a> | <a href="#">Datenschutz</a></p>
+        <p>Folge uns auf <a href="https://instagram.com/dpsg_phoenix" target="_blank">Instagram</a></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

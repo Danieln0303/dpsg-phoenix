@@ -72,6 +72,8 @@
       },
       "scripts": {
             "dev": "vite",
-            "build": "vite build"
+            "build": "vite build",
+            "lint": "echo 'Linting skipped for pure HTML/CSS.'",
+            "format": "echo 'Formatting skipped for pure HTML/CSS.'"
       }
 }

@@ -1,34 +1,235 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Startseite für Pfadfindergruppe - DPSG Phoenix</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER UND NAVIGATION -->
+    <header class="header">
+      <div class="header-container">
+        <a href="#" class="logo-link" aria-label="Zur Startseite">
+          <img src="assets/images/logo.png" alt="DPSG Phoenix Logo" class="logo-img" />
+          <span class="logo-text">DPSG-Phoenix</span>
+        </a>
+        <nav class="main-nav">
+          <ul class="nav-list">
+            <li><a href="#wer-wir-sind">Wer wir sind</a></li>
+            <li><a href="#unsere-gruppen">Unsere Gruppen</a></li>
+            <li><a href="#unsere-abenteuer">Unsere Abenteuer</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-  <!DOCTYPE html>
-  <html lang="en">
-    <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Startseite für Pfadfindergruppe</title>
-      <style>
-        /* Basic reset */
-        body {
-          margin: 0;
-          padding: 0;
-          width: 100%;
-          overflow-x: hidden;
-          background-color: white; /* Ensure background is white */
-        }
-        
-        /* Ensure root takes full width and centers content */
-        #root {
-          width: 100%;
-          max-width: 100%;
-          margin: 0 auto;
-          padding: 0;
-          display: block;
-        }
-      </style>
-    </head>
+    <main>
+      <!-- HERO BEREICH (Werde Teil unserer Abenteuer) -->
+      <section class="hero" id="home">
+        <div class="hero-bg-container">
+          <img src="assets/images/hero-bg.jpg" alt="Pfadfinder am Lagerfeuer" class="hero-bg" />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1>Wachse <br />im <span class="text-secondary">Team</span> <br />und im <span class="text-accent">Tun</span></h1>
+          <p class="hero-subtitle">Werde Teil unserer Abenteuer</p>
+        </div>
+      </section>
 
-    <body>
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-    </body>
-  </html>
-  
+      <!-- WER WIR SIND BEREICH -->
+      <section class="about-section" id="wer-wir-sind">
+        <div class="container">
+          <h2 class="section-title">Was machen wir als Pfadfinder</h2>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>Wir sind der Stamm Phoenix im Diözesanverband Berlin der Deutschen Pfadfinder*Innenschaft Sankt Georg (DPSG). Unser Stamm wurde 2007 in der Gemeinde St. Ludwig gegründet und geht auf die Stämme Heilig Kreuz und Maximilian Kolbe zurück. Als Teil der DPSG bieten wir jungen Menschen einen Ort, an dem sie Gemeinschaft finden, sich weiterentwickeln und spannende Abenteuer erleben können.</p>
+              <p>Unsere Gruppenstunden finden einmal wöchentlich in unseren Räumen in der Johann-Georg-Straße 8, 10709 Berlin statt. Dort treffen sich unsere vier Altersstufen – die Wölflinge (6–9 Jahre), die Jungpfadfinder*innen (9–12 Jahre), die Pfadis (12–16 Jahre) und die Rover (16–21 Jahre) – um gemeinsam zu lernen, zu spielen und zu wachsen.</p>
+              <p>Neben den regelmäßigen Gruppenstunden bieten wir ein vielfältiges Programm, das Pfingst-, Sommer- und Winterlager und andere coole Aktionen umfasst. Diese finden an verschiedenen Orten in Deutschland und manchmal auch im Ausland statt. Hier sammeln wir nicht nur unvergessliche Erlebnisse, sondern auch wertvolle Erfahrungen, die uns als Gemeinschaft stärken.</p>
+              <p>Ein wichtiger Bestandteil unserer Aktivitäten ist das Leben und Erleben in der Natur, weshalb wir bei unseren Lagern auch meistens draußen zelten. Lasst Euch davon jedoch nicht abschrecken – unser Programm ist flexibel und kann individuell angepasst werden, sodass für jeden etwas dabei ist.</p>
+              <p>Wir freuen uns immer über neue Leute – sowohl Neulinge als auch Wiedereinsteiger. Wenn Du Interesse hast, an unseren Gruppenstunden teilzunehmen oder sogar selbst eine Gruppenstunde zu leiten, kontaktiere uns gerne unter vorstand@dpsg-phoenix.de.</p>
+              <p>Für einen aktuellen Einblick in unsere Aktivitäten und Projekte empfehlen wir, uns auf Instagram unter @dpsg_phoenix zu folgen.</p>
+              <p>Wir freuen uns darauf, Dich kennenzulernen!</p>
+            </div>
+            <div class="about-images">
+               <img src="assets/images/about-1.jpg" alt="Pfadfinder Aktivitäten" class="img-top" />
+               <img src="assets/images/about-2.jpg" alt="Pfadfinder Gruppe" class="img-bottom-left" />
+               <img src="assets/images/about-3.jpg" alt="Pfadfinder Lager" class="img-bottom-right" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- UNSERE GRUPPEN BEREICH -->
+      <section class="groups-section" id="unsere-gruppen">
+        <div class="container">
+          <div class="groups-header">
+            <h2 class="section-title">Für wen ist das</h2>
+            <div class="groups-intro">
+               <p>Hier finden alle ihren Platz, die Abenteuer erleben, Werte stärken und gemeinsam wachsen möchten. Die Inhalte richten sich an neugierige Einsteiger, die erste Schritte im Pfadfinden gehen wollen, ebenso wie an erfahrene Mitglieder, die neue Herausforderungen suchen.</p>
+               <p>Auch Eltern und Unterstützer erhalten einen Einblick, wie das Pfadfinderprogramm Persönlichkeitsentwicklung, Verantwortung und soziales Miteinander fördert.</p>
+            </div>
+            <a href="#anmeldung" class="btn btn-accent">Lerne mehr</a>
+            <a href="#projekte" class="btn btn-secondary">Alle unsere Projekte</a>
+          </div>
+
+          <!-- GRUPPEN KARTEN (Wölflinge, Jufis, Pfadis, Rover) -->
+          <div class="groups-list">
+
+            <!-- WÖLFLINGE (ORANGE) -->
+            <div class="group-card bg-secondary-light">
+              <div class="group-icon-container">
+                 <img src="assets/images/group-1.jpg" alt="Wölflinge Symbol" class="group-icon" />
+              </div>
+              <div class="group-info">
+                 <h3 class="group-title text-dark">Wölflinge</h3>
+                 <p class="group-age text-dark">6-10 Jährige</p>
+                 <p class="group-time text-dark">Di. 17:00 - 18:30</p>
+              </div>
+            </div>
+
+            <!-- JUNGPFADFINDER (BLAU) -->
+            <div class="group-card bg-blue">
+              <div class="group-icon-container">
+                 <img src="assets/images/group-2.jpg" alt="Jungpfadfinder Symbol" class="group-icon" />
+              </div>
+              <div class="group-info">
+                 <h3 class="group-title text-dark">Jungpfadfinder</h3>
+                 <p class="group-age text-dark">10-14 Jährige</p>
+                 <p class="group-time text-dark">Mi. 17:00 - 18:30</p>
+              </div>
+            </div>
+
+            <!-- PFADFINDER (GRÜN) -->
+            <div class="group-card bg-green">
+              <div class="group-icon-container">
+                 <img src="assets/images/group-3.jpg" alt="Pfadfinder Symbol" class="group-icon" />
+              </div>
+              <div class="group-info">
+                 <h3 class="group-title text-dark">Pfadfinder</h3>
+                 <p class="group-age text-dark">13-16 Jährige</p>
+                 <p class="group-time text-dark">Mi. 19:00 - 20:30</p>
+              </div>
+            </div>
+
+            <!-- ROVER (ROT) -->
+            <div class="group-card bg-danger">
+              <div class="group-icon-container">
+                 <img src="assets/images/about-1.jpg" alt="Rover Symbol" class="group-icon" />
+              </div>
+              <div class="group-info">
+                 <h3 class="group-title text-dark">Rover</h3>
+                 <p class="group-age text-dark">Ü16 Jährige</p>
+                 <p class="group-time text-dark">Di. 19:00 - 20:30</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- UNSERE PROJEKTE BEREICH -->
+      <section class="projects-section bg-dark-purple" id="unsere-abenteuer">
+        <div class="container text-center">
+          <h2 class="section-title text-off-white">Unsere Projekte</h2>
+
+          <!-- BILDER-KARUSSELL (Bilder hier hinzufügen oder entfernen) -->
+          <div class="carousel-container">
+             <div class="carousel-track">
+                <img src="assets/images/project-1.jpg" alt="Projektbild 1" class="carousel-item" />
+                <img src="assets/images/project-2.jpg" alt="Projektbild 2" class="carousel-item" />
+                <img src="assets/images/project-3.jpg" alt="Projektbild 3" class="carousel-item" />
+                <img src="assets/images/carousel-1.jpg" alt="Projektbild 4" class="carousel-item" />
+                <img src="assets/images/carousel-2.jpg" alt="Projektbild 5" class="carousel-item" />
+             </div>
+          </div>
+
+          <a href="#" class="btn btn-accent mt-lg">Alle unsere Projekte</a>
+        </div>
+      </section>
+
+      <!-- WERDE TEIL UNSERES STAMMES BEREICH -->
+      <section class="join-section" id="anmeldung">
+        <div class="container">
+          <h2 class="section-title text-center">Werde Teil unseres Stammes</h2>
+          <div class="join-content">
+             <div class="join-text">
+                <p>Du suchst ein Umfeld, in dem Abenteuer, Gemeinschaft und Verantwortung zusammengehören? Bei uns findest du Freundschaften, die bleiben, Aktivitäten, die dich fordern, und Erfahrungen, die dich wachsen lassen. Ob du gerne draußen unterwegs bist, neue Fähigkeiten lernen willst oder einfach eine Gruppe suchst, in der du du selbst sein kannst – wir freuen uns über jedes neue Mitglied, das unseren Stamm bereichert.</p>
+                <p>Wenn du neugierig geworden bist und den nächsten Schritt gehen möchtest, findest du in unserem <a href="#" class="text-link">Anmeldeformular</a> alle wichtigen Infos zu Einstieg, Beitrag und Ansprechpartnern. Füll es einfach aus und komm bei einer unserer Gruppenstunden vorbei – wir heißen dich gerne willkommen.</p>
+             </div>
+
+             <!-- KONTAKT UND KARTE -->
+             <div class="contact-card">
+                <div class="contact-info">
+                   <div class="contact-item">
+                      <div class="contact-icon bg-secondary-light">
+                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-purple"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                      </div>
+                      <div class="contact-details">
+                         <h4>E-Mail</h4>
+                         <p>vorstand@dpsg-phoenix.de</p>
+                      </div>
+                   </div>
+                   <div class="contact-item">
+                      <div class="contact-icon bg-secondary-light">
+                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-purple"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                      </div>
+                      <div class="contact-details">
+                         <h4>Adresse</h4>
+                         <p>Johann-Georg-Straße 8<br>10709 Berlin</p>
+                      </div>
+                   </div>
+                   <div class="contact-item">
+                      <div class="contact-icon bg-secondary-light">
+                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-purple"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                      </div>
+                      <div class="contact-details">
+                         <h4>Öffnungszeiten</h4>
+                         <div class="times-grid">
+                            <span>Di.</span> <span>17:00 - 18:30<br>19:00 - 20:30</span>
+                            <span>Mi.</span> <span>17:00 - 18:30<br>19:00 - 20:30</span>
+                         </div>
+                      </div>
+                   </div>
+                </div>
+                <div class="contact-map">
+                   <img src="assets/images/project-3.jpg" alt="Karte" class="map-img" />
+                </div>
+             </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-container container">
+         <div class="footer-links-group">
+            <h4>Weiterführende Links</h4>
+            <ul class="footer-links">
+               <li><a href="#">Rechtliches</a></li>
+               <li><a href="#">Ruesthaus.de</a></li>
+               <li><a href="#">dpsg-berlin.de</a></li>
+               <li><a href="#">dpsg.de</a></li>
+               <li><a href="#">Jugend-netz.de</a></li>
+            </ul>
+         </div>
+         <div class="footer-links-group">
+            <h4>Unterlagen</h4>
+            <ul class="footer-links">
+               <li><a href="#">Anmeldeformular</a></li>
+               <li><a href="#">Lastschriftmandat</a></li>
+               <li><a href="#">Sommerlager Packliste</a></li>
+            </ul>
+         </div>
+      </div>
+      <div class="footer-bottom">
+         <div class="phoenix-logo-footer">
+            <svg width="60" height="76" viewBox="0 0 99 125" fill="none" xmlns="http://www.w3.org/2000/svg">
+               <path d="M49.5 0L64.5 30L99 35L74.5 60L80 95L49.5 80L19 95L24.5 60L0 35L34.5 30L49.5 0Z" fill="#FFA352"/>
+            </svg>
+         </div>
+      </div>
+    </footer>
+  </body>
+</html>

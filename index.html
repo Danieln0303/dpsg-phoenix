@@ -1,34 +1,385 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Startseite für Pfadfindergruppe</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HEADER START -->
+    <header>
+      <div class="container header-inner">
+        <div class="logo-container">
+          <!-- Change Logo Here -->
+          <img
+            src="assets/images/logo.png"
+            alt="Scouts Logo"
+            class="logo-img"
+            width="60"
+            height="60"
+            onerror="
+              this.src =
+                'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgdmlld0JveD0iMCAwIDYwIDYwIj48Y2lyY2xlIGN4PSIzMCIgY3k9IjMwIiByPSIyNiIgZmlsbD0iI0U4NzgxNiIvPjwvc3ZnPg=='
+            "
+          />
+          <span class="logo-text">DPSG Phoenix</span>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="#home">Startseite</a></li>
+            <li><a href="#about">Über Uns</a></li>
+            <li><a href="#groups">Gruppen</a></li>
+            <li><a href="#projects">Projekte</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- HEADER END -->
 
-  <!DOCTYPE html>
-  <html lang="en">
-    <head>
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Startseite für Pfadfindergruppe</title>
-      <style>
-        /* Basic reset */
-        body {
-          margin: 0;
-          padding: 0;
-          width: 100%;
-          overflow-x: hidden;
-          background-color: white; /* Ensure background is white */
-        }
-        
-        /* Ensure root takes full width and centers content */
-        #root {
-          width: 100%;
-          max-width: 100%;
-          margin: 0 auto;
-          padding: 0;
-          display: block;
-        }
-      </style>
-    </head>
+    <main>
+      <!-- HERO SECTION START -->
+      <section id="home" class="hero">
+        <div class="container">
+          <div class="hero-content">
+            <h1>Abenteuer. <br />Gemeinschaft. <br />Natur.</h1>
+            <p>
+              Werde Teil unserer Pfadfindergruppe und entdecke die Welt auf eine
+              neue Art.
+            </p>
+            <a href="#join" class="btn btn-primary">Jetzt mitmachen</a>
+          </div>
+        </div>
+        <!-- Decorative Images for larger screens -->
+        <div class="hero-images" aria-hidden="true">
+          <div class="hero-img-box hero-img-1">
+            <img src="assets/images/hero-bg.jpg" alt="" />
+          </div>
+          <div class="hero-img-box hero-img-2">
+            <img src="assets/images/carousel-1.jpg" alt="" />
+          </div>
+          <div class="hero-img-box hero-img-3">
+            <img src="assets/images/carousel-2.jpg" alt="" />
+          </div>
+        </div>
+      </section>
+      <!-- HERO SECTION END -->
 
-    <body>
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-    </body>
-  </html>
-  
+      <!-- ABOUT SECTION START -->
+      <section id="about" class="about">
+        <div class="container">
+          <h2>Wer wir sind</h2>
+          <p class="about-text">
+            Wir sind die DPSG Phoenix, eine lebendige Pfadfindergruppe für
+            Kinder und Jugendliche. Bei uns lernst du, Verantwortung zu
+            übernehmen, die Natur zu schätzen und echte Freunde zu finden.
+          </p>
+        </div>
+      </section>
+      <!-- ABOUT SECTION END -->
+
+      <!-- GROUPS SECTION START -->
+      <section id="groups" class="groups">
+        <div class="container">
+          <h2>Unsere Gruppen</h2>
+          <div class="groups-grid">
+            <!-- Wölflinge -->
+            <div class="group-card group-woelflinge">
+              <span class="group-age">7 - 10 Jahre</span>
+              <h3>Wölflinge</h3>
+              <p>Spielerisch die Welt entdecken und erste Abenteuer erleben.</p>
+              <p class="group-time">Mi. 17:00 - 18:30</p>
+            </div>
+
+            <!-- Jungpfadfinder -->
+            <div class="group-card group-jungpfadfinder">
+              <span class="group-age">10 - 13 Jahre</span>
+              <h3>Jungpfadfinder</h3>
+              <p>Eigene Grenzen austesten und im Team zusammenarbeiten.</p>
+              <p class="group-time">Di. 17:00 - 18:30</p>
+            </div>
+
+            <!-- Pfadfinder -->
+            <div class="group-card group-pfadfinder">
+              <span class="group-age">13 - 16 Jahre</span>
+              <h3>Pfadfinder</h3>
+              <p>Verantwortung übernehmen und eigene Projekte gestalten.</p>
+              <p class="group-time">Mi. 19:00 - 20:30</p>
+            </div>
+
+            <!-- Rover -->
+            <div class="group-card group-rover">
+              <span class="group-age">16 - 20 Jahre</span>
+              <h3>Rover</h3>
+              <p>Die Welt erkunden und als Gruppe zusammenwachsen.</p>
+              <p class="group-time">Di. 19:00 - 20:30</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- GROUPS SECTION END -->
+
+      <!-- PROJECTS CAROUSEL SECTION START -->
+      <section id="projects" class="projects">
+        <div class="container">
+          <h2>Unsere Projekte</h2>
+
+          <div class="carousel-container">
+            <button
+              class="carousel-btn prev"
+              aria-label="Vorheriges Bild"
+              onclick="
+                document
+                  .querySelector('.carousel-track')
+                  .scrollBy({ left: -300, behavior: 'smooth' })
+              "
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M15 18l-6-6 6-6" />
+              </svg>
+            </button>
+
+            <div class="carousel-track">
+              <!-- CAROUSEL START - ADD IMAGES HERE -->
+              <!-- Add or remove .carousel-slide blocks below to change images -->
+
+              <div class="carousel-slide">
+                <img
+                  src="assets/images/carousel-1.jpg"
+                  alt="Projekt 1"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="carousel-slide">
+                <img
+                  src="assets/images/carousel-2.jpg"
+                  alt="Projekt 2"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="carousel-slide">
+                <img
+                  src="assets/images/hero-bg.jpg"
+                  alt="Projekt 3"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="carousel-slide">
+                <img
+                  src="assets/images/carousel-1.jpg"
+                  alt="Projekt 4"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="carousel-slide">
+                <img
+                  src="assets/images/carousel-2.jpg"
+                  alt="Projekt 5"
+                  loading="lazy"
+                />
+              </div>
+
+              <!-- CAROUSEL END -->
+            </div>
+
+            <button
+              class="carousel-btn next"
+              aria-label="Nächstes Bild"
+              onclick="
+                document
+                  .querySelector('.carousel-track')
+                  .scrollBy({ left: 300, behavior: 'smooth' })
+              "
+            >
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="projects-action">
+            <a href="#" class="btn btn-light">Alle unsere Projekte</a>
+          </div>
+        </div>
+      </section>
+      <!-- PROJECTS CAROUSEL SECTION END -->
+
+      <!-- CTA SECTION START -->
+      <section id="join" class="cta">
+        <div class="container">
+          <div class="cta-content">
+            <h2>Werde Teil unseres Stammes</h2>
+            <p>
+              Du suchst ein Umfeld, in dem Abenteuer, Gemeinschaft und
+              Verantwortung zusammengehören? Füll einfach unser Anmeldeformular
+              aus und komm bei einer unserer Gruppenstunden vorbei.
+            </p>
+            <br />
+            <a href="#" class="btn btn-primary">Zum Anmeldeformular</a>
+          </div>
+        </div>
+      </section>
+      <!-- CTA SECTION END -->
+
+      <!-- CONTACT SECTION START -->
+      <section class="contact">
+        <div class="container">
+          <div class="contact-card">
+            <div class="contact-info">
+              <!-- Email -->
+              <div class="info-item">
+                <div class="info-icon" aria-hidden="true">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#4D3EC3"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                    ></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                  </svg>
+                </div>
+                <div class="info-content">
+                  <h4>E-Mail</h4>
+                  <p>vorstand@dpsg-phoenix.de</p>
+                </div>
+              </div>
+
+              <!-- Address -->
+              <div class="info-item">
+                <div class="info-icon" aria-hidden="true">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#4D3EC3"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"
+                    ></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div class="info-content">
+                  <h4>Adresse</h4>
+                  <p>Johann-Georg-Straße 8<br />107009 Berlin</p>
+                </div>
+              </div>
+
+              <!-- Hours -->
+              <div class="info-item">
+                <div class="info-icon" aria-hidden="true">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#4D3EC3"
+                    stroke-width="2"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div class="info-content">
+                  <h4>Öffnungszeiten</h4>
+                  <p>Di. & Mi. 17:00 - 18:30<br />19:00 - 20:30</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Map Image -->
+            <div class="map-container">
+              <img
+                src="assets/images/map-placeholder.jpg"
+                alt="Karte des Standorts"
+                onerror="
+                  this.src =
+                    'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMzUwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjNmM2YzIi8+PHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmaWxsPSIjOTk5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBkeT0iLjNlbSI+S2FydGUgUGxhY2Vob2xkZXI8L3RleHQ+PC9zdmc+'
+                "
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- CONTACT SECTION END -->
+    </main>
+
+    <!-- FOOTER START -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col footer-logo">
+            <!-- Footer Logo -->
+            <img
+              src="assets/images/logo.png"
+              alt="Scouts Logo"
+              onerror="
+                this.src =
+                  'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgdmlld0JveD0iMCAwIDYwIDYwIj48Y2lyY2xlIGN4PSIzMCIgY3k9IjMwIiByPSIyNiIgZmlsbD0iI0U4NzgxNiIvPjwvc3ZnPg=='
+              "
+              loading="lazy"
+            />
+          </div>
+
+          <div class="footer-col">
+            <h4>Weiterführende Links</h4>
+            <ul>
+              <li><a href="#">Rechtliches</a></li>
+              <li><a href="#">Ruesthaus.de</a></li>
+              <li><a href="#">dpsg-berlin.de</a></li>
+              <li><a href="#">dpsg.de</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Unterlagen</h4>
+            <ul>
+              <li><a href="#">Anmeldeformular</a></li>
+              <li><a href="#">Lastschriftmandat</a></li>
+              <li><a href="#">Sommerlager Packliste</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2024 DPSG Phoenix. Alle Rechte vorbehalten.</p>
+        </div>
+      </div>
+    </footer>
+    <!-- FOOTER END -->
+  </body>
+</html>
